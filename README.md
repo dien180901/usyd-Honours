@@ -25,7 +25,8 @@ Honours_Project/
 
 ## Set Cover Experiments
 
-The main function for running the streaming set cover experiments is `Main_Experiment_Set_Cover()`.
+The main function for running the streaming set cover experiments is `Main_Experiment_Set_Cover()`. This function runs the Greedy, D1, and SSY algorithms, as described in the experimental section of the thesis.
+
 
 The results are saved in:
 

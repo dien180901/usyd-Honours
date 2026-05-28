@@ -9,8 +9,8 @@ The `Data/` and `Experiments/` folders are not included in this repository becau
 
 Download them here:
 
-- [Download Data folder]()
-- [Download Experiments/results folder]()
+- [Download Data folder](https://drive.google.com/file/d/1QIuKN8NdPmUX383tOFu7WR2CojhY9-Ls/view?usp=sharing)
+- [Download Experiments/results folder](https://drive.google.com/file/d/1OTwSoCcFCWnYWp20oV2aa7-VXCnrGIlD/view?usp=sharing)
 
 After downloading, place the folders in the root of this project:
 

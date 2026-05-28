@@ -1,0 +1,10 @@
+Data/
+Experiments/
+myenv/
+
+.DS_Store
+__pycache__/
+*.pyc
+*.csv
+*.png
+*.txt *.zip

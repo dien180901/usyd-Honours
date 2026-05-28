@@ -1,0 +1,42 @@
+## Set Cover Experiments
+
+The main function for running the streaming set cover experiments is `Main_Experiment_Set_Cover()`.
+
+The results are saved in:
+
+`Experiments/LAA_vs_Greedy_Set_Cover`
+
+This folder contains results for both real and generated data. Each experiment result folder includes:
+
+- `random_bits/`: stores the random bits used to generate predictions, which allows the experiments to be reproduced.
+- `solutions/`: stores the solutions produced by the algorithms.
+- `summary.csv`: contains the summary information for the experiment results.
+
+## Streaming Set Coverage Experiments
+
+The streaming set coverage experiments are run using three main functions:
+
+- `MV_Vs_Greedy_Algorithms_Compare_No_Shuffle()`: compares MV and Greedy without shuffling the input sets.
+- `MV_Vs_Greedy_Algorithms_Compare_with_Shuffling()`: compares MV and Greedy after randomly shuffling the input sets.
+- `Extract_LAA_From_MV_Greedy_CSV()`: uses the MV/Greedy CSV results to run the LAA experiment with different oracle and LAA epsilon values.
+
+The shuffle experiment saves the results to:
+
+`Experiments/MV_vs_Greedy/100_sets_MV_VS_Greedy_shuffled.csv`
+
+The no-shuffle experiment saves the results to:
+
+`Experiments/MV_vs_Greedy/100_sets_MV_VS_Greedy_no_shuffle.csv`
+
+## Generating Plots
+
+The function `all_plotting_test()` is used to generate all experiment plots.
+
+Before running the function, create an output folder named:
+
+`test`
+
+Then run:
+
+```python
+all_plotting_test()
